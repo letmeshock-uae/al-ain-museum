@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-desert-sand: #E8D5B7;
+  --color-desert-dark: #C4A265;
+  --color-desert-light: #F5EDE0;
+  --color-oasis-blue: #4ECDC4;
+  --color-sunset-orange: #FF6B35;
+  --color-palm-green: #2ECC71;
+  --color-pottery-red: #C4622D;
+  --color-gold: #FFD700;
+  --color-night-blue: #1A1A2E;
+  --color-cream: #FFF8F0;
+  --color-correct: #2ECC71;
+  --color-incorrect: #E74C3C;
+  --color-bronze: #CD7F32;
+  --color-sandstone: #C2B280;
+  --font-family-display: 'Fredoka', system-ui, sans-serif;
+  --font-family-body: 'Nunito', system-ui, sans-serif;
+  /* Standard page gutter — 20px on mobile, 24px on sm+ */
+  --spacing-page: 20px;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-family-body);
+  background: var(--color-desert-sand);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Safe-area support for notched phones */
+@supports (padding: env(safe-area-inset-top)) {
+  .safe-top { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink::after {
+  content: '|';
+  animation: blink 1s infinite;
+  color: var(--color-sunset-orange);
+  font-weight: bold;
+}
+
+@keyframes badge-reveal {
+  0% { transform: scale(0) rotate(-180deg); opacity: 0; }
+  60% { transform: scale(1.2) rotate(10deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.badge-animate {
+  animation: badge-reveal 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.screen-enter {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.quiz-option {
+  transition: all 0.2s ease;
+}
+
+.quiz-option:active {
+  transform: scale(0.95);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

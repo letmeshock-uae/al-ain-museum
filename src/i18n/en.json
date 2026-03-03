@@ -1,0 +1,76 @@
+{
+  "welcome": {
+    "greeting": "Hi there, young explorer!",
+    "subtitle": "You've just stepped into the real past with Al Ain Museum!",
+    "letsGo": "Let's discover ancient treasures together!",
+    "startQuest": "Start Quest",
+    "loading": "Preparing your adventure..."
+  },
+  "explorer": {
+    "avatarIntro": "This hall hides secrets of ancient settlers. Find all the glowing objects!",
+    "artifactsFound": "{{count}} / {{total}} found",
+    "tapToExplore": "Tap a glowing marker!",
+    "goFind": "Go find the glowing markers!",
+    "ohFound": "Oh, found something interesting? Let's explore!"
+  },
+  "artifacts": {
+    "pottery": {
+      "name": "Ancient Clay Vessel",
+      "description": "This beautiful clay vessel was crafted by settlers over 4,000 years ago in the Al Ain oasis. They used it to store precious water and grain during the hot desert months.",
+      "quiz": {
+        "question": "What was this ancient vessel used for?",
+        "options": ["Storing water and grain", "Playing music", "Building houses"],
+        "correct": 0
+      }
+    },
+    "dagger": {
+      "name": "Bronze Ceremonial Dagger",
+      "description": "This magnificent bronze dagger dates back to the Bronze Age. It was not used for fighting — it was a ceremonial object carried by tribal leaders during important gatherings.",
+      "quiz": {
+        "question": "What is this dagger made of?",
+        "options": ["Pure gold", "Bronze", "Silver and diamonds"],
+        "correct": 1
+      }
+    },
+    "tablet": {
+      "name": "Ancient Stone Tablet",
+      "description": "This stone tablet contains some of the earliest writing symbols found in the Arabian Peninsula. Ancient scribes carved these marks to record trade agreements and important events.",
+      "quiz": {
+        "question": "What are the markings on this tablet?",
+        "options": ["A recipe for cookies", "Ancient writing symbols", "Just random scratches"],
+        "correct": 1
+      }
+    },
+    "necklace": {
+      "name": "Royal Gold Necklace",
+      "description": "This stunning gold necklace was worn by ancient royalty in the Al Ain region. The intricate patterns represent the sun and stars — symbols of power and protection.",
+      "quiz": {
+        "question": "Who would have worn this necklace?",
+        "options": ["Desert camels", "Royalty and nobles", "Children at school"],
+        "correct": 1
+      }
+    }
+  },
+  "quiz": {
+    "correct": "Amazing! You got it right!",
+    "incorrect": "Not quite! The answer is: {{answer}}",
+    "learnMore": "Learn More",
+    "nextSurprise": "Next Surprise!",
+    "backToExplore": "Back to Explore"
+  },
+  "reward": {
+    "title": "Time Explorer",
+    "congratulations": "Congratulations, explorer! You've discovered all the ancient treasures of Al Ain!",
+    "score": "You got {{score}} out of {{total}} correct!",
+    "takeSelfie": "Take a Selfie",
+    "shareWithFriends": "Share with Friends",
+    "hashtag": "#AlAinMuseum #TimeExplorer",
+    "playAgain": "Play Again"
+  },
+  "common": {
+    "soundOn": "Sound On",
+    "soundOff": "Sound Off",
+    "back": "Back",
+    "close": "Close"
+  }
+}
